@@ -7,8 +7,6 @@ categories: [contos]
 ---
 >O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz
 
-As curvas e o destino
-
 Passei pelos quatro cantos da vida, viajei por todos os rincões desse país. Fui á maioria das fronteiras. Corri mundo, acelerei. Fiz tantas curvas que um corpo de mulher jamais poderia acompanhar e ainda assim não encontrei um amor. Procurei em postos, pousadas, vilas, cidades e estradas. Nunca encontrei ninguém. Claro que sempre me dei bem com as mulheres, sempre tive uma a meu lado. Às vezes mais de uma, tive até uma mulher que abandonei quando contou que estava grávida. Mas amor mesmo: nada.
 
 Saindo de São Paulo indo pra Vitória um caminho louco de 365 curvas apertadas subindo pra Monlevade. Sempre que fazia esse caminho ficava endoidecido. Se dormir cai em ribanceira ou perde a carga. Estradinha perigosa essa. Era madrugada, meio vesgo de sono e muito cansado da viagem resolvi parar numa pousada para desarriar os ossos e tomar um café. Desci do trucão, levei comigo o trabuco e o balde d'água. Desanuviei os olhos com as costas da mão e caminhei para o banheiro fedorento do lado de fora da pousada. Fiz as necessidades e enchi o balde com uma água barrenta e voltei pro trução pra dar uma lavada no parabrisa. Ia voltar à pousada para encher a garrafa de café quando uma mão frienta e macia tocou meu ombro:
