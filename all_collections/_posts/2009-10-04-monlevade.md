@@ -1,10 +1,10 @@
 ---
 layout: post
 title: Toda estrada
-date: 2012-01-22 10:00:00
-categories: [poema]
+date: 2009-10-04 10:00:00
+categories: [contos]
 ---
->O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz:
+>O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz
 
 As curvas e o destino
 
