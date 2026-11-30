@@ -17,7 +17,7 @@ Saindo de São Paulo indo pra Vitória um caminho louco de 365 curvas apertadas 
 
 Como falar não pra uma vozinha melosa daquela?
 
-- Pra onde você vai menina, num gosto de dar carona não, hein!
+-Pra onde você vai menina, num gosto de dar carona não, hein!
 
 Tô sem rumo moço, mas quero chegar em Valadares pra achar minha mãe e pegar meus documentos.
 Oh, nem pensar. Mulher na boléia de caminhão só dá problema. Nem vou pra Valadares.
@@ -31,7 +31,7 @@ Ela me esperava sentada nos degraus da boléia. Ao vê-la senti uma coisa que n�
 
 Sua voz era tão cândida quanto uma estrada sem buracos. Eu não respondi e perguntei de supetão:
 
-- E você, não quis se casar não? Onde está seu marido?
+-E você, não quis se casar não? Onde está seu marido?
 
 -Não tenho marido, não tenho ninguém. Só quero encontrar minha mãe pra gente ficar junto. Vida sem família é triste né?
 
