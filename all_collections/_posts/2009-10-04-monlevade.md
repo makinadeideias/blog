@@ -1,6 +1,7 @@
 ---
 layout: post
-title: Toda estrada
+title: As curvas e o destino
+
 date: 2009-10-04 10:00:00
 categories: [contos]
 ---
