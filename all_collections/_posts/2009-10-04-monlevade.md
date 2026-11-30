@@ -3,7 +3,7 @@ layout: post
 title: As curvas e o destino
 
 date: 2009-10-04 10:00:00
-categories: [contos]
+categories: [conto]
 ---
 >O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz
 
