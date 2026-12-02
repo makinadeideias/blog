@@ -31,7 +31,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: github-pages
-          path: "."
+          path: "https://github.com/makinadeideias/blog"
 
       - name: Deploy to GitHub Pages
         id: deployment
