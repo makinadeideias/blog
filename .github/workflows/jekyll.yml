@@ -18,12 +18,13 @@ jobs:
 
       - name: Instalar dependências e gerar site Jekyll
         run: |
-          RUBY_BIN=$(find /opt/hostedtoolcache/Ruby -maxdepth 4 -type d -name "bin" 2>/dev/null | sort -V | tail -n 1)
+          RUBY_BIN=$(find /opt/hostedtoolcache/Ruby/3.* -maxdepth 3 -type d -name "bin" 2>/dev/null | sort -V | tail -n 1)
           if [ -n "$RUBY_BIN" ]; then
             export PATH="$RUBY_BIN:$PATH"
           else
             sudo apt-get update && sudo apt-get install -y ruby-full build-essential zlib1g-dev
           fi
+          ruby -v
           rm -f Gemfile.lock
           gem install bundler --no-document
           bundle config set --local path 'vendor/bundle'
