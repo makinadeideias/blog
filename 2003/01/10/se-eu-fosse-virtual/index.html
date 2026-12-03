@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Se eu fosse virtual | A cabeça da Mákina</title>
+  
+  <style>
+    /* 1. Aplica a fonte monoespaçada em todos os elementos do site */
+    body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+      font-family: "Courier New", Courier, ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace !important;
+    }
+
+    /* =========================================
+       2. CORES DO LIGHT MODE (Mais escuro)
+       ========================================= */
+    
+    html[data-theme="light"] body,
+    html[data-theme="light"] p,
+    html[data-theme="light"] h1,
+    html[data-theme="light"] h2,
+    html[data-theme="light"] h3,
+    html[data-theme="light"] h4,
+    html[data-theme="light"] h5,
+    html[data-theme="light"] h6,
+    html[data-theme="light"] li,
+    html[data-theme="light"] span,
+    html[data-theme="light"] div {
+      color: #1a1a1a !important; 
+    }
+
+    /* =========================================
+       3. CORES DO DARK MODE
+       ========================================= */
+    
+    html[data-theme="dark"] body {
+      background-color: #222222 !important; 
+      color: #e8e8e8 !important; 
+    }
+
+    html[data-theme="dark"] h1,
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] h3,
+    html[data-theme="dark"] p {
+      color: #e8e8e8 !important;
+    }
+
+    html[data-theme="dark"] a,
+    html[data-theme="dark"] .note-title,
+    html[data-theme="dark"] .menu-perfil a {
+      color: #6699ff !important; 
+    }
+
+    html[data-theme="dark"] .note-date,
+    html[data-theme="dark"] time,
+    html[data-theme="dark"] .section-title {
+      color: #a0a0a0 !important;
+    }
+  </style>
+
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (systemPrefersDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Courier Prime + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="/blog/assets/css/style.css">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Se eu fosse virtual | A cabeça da Mákina</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Se eu fosse virtual" />
+<meta name="author" content="Flávio Martins" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="“Chegou o tempo em que ou você é alguém@onde.oque ou você não é ninguém”" />
+<meta name="twitter:description" property="og:description" content="“Chegou o tempo em que ou você é alguém@onde.oque ou você não é ninguém”" />
+<link rel="canonical" href="https://makinadeideias.github.io/blog/2003/01/10/se-eu-fosse-virtual/" />
+<meta property="og:url" content="https://makinadeideias.github.io/blog/2003/01/10/se-eu-fosse-virtual/" />
+<meta property="og:site_name" content="A cabeça da Mákina" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2003-01-10T08:00:00-02:00" />
+<meta property="article:modified_time" content="2003-01-10T08:00:00-02:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Se eu fosse virtual" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Flávio Martins"},"dateModified":"2003-01-10T08:00:00-02:00","datePublished":"2003-01-10T08:00:00-02:00","description":"“Chegou o tempo em que ou você é alguém@onde.oque ou você não é ninguém”","headline":"Se eu fosse virtual","mainEntityOfPage":{"@type":"WebPage","@id":"https://makinadeideias.github.io/blog/2003/01/10/se-eu-fosse-virtual/"},"url":"https://makinadeideias.github.io/blog/2003/01/10/se-eu-fosse-virtual/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+        <h1 class="logo" style="margin: 0;">
+          <a href="/blog/">A cabeça da Mákina</a>
+        </h1>
+        
+
+
+        <button id="theme-btn" class="theme-btn" aria-label="Alternar tema" type="button" style="margin-left: auto;">
+          <!-- Ícone do Sol (Modo Claro) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Ícone da Lua (Modo Escuro) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <hr class="sep">
+    </header>
+
+    <main class="content">
+      <article class="post-single">
+  <header class="post-header">
+    <div class="post-meta">
+      <time>10 de Jan de 2003</time>
+      <span class="meta-sep">·</span>
+      <span class="post-author">Flávio Martins</span>
+    </div>
+
+    <h1 class="post-title">Se eu fosse virtual</h1>
+
+    <!-- Tags posicionadas abaixo do título -->
+    
+  </header>
+    <p><em>“Chegou o tempo em que ou você é alguém@onde.oque ou você não é ninguém”</em></p>
+
+<p>Se pudesse ser uma coisa, uma outra coisa, eu queria ser um software, digital, virtual. Não seria muito exigente. Bastava ser virtual. Se eu assim fosse, eu dominaria as dimensões do tempo e do espaço e viajaria pelo planeta digital e me deliciaria congestionando o tráfego na Trafalgar Square. Literalmente passearia pelos sites literários e num dia de sol  enviaria um e-mail a Castro Alves e navegaríamos por mares nunca dantes navegados em companhia de Camões e Robinson Crusoe. Também por e-mail, convidaria Helena e Capitu para ir à Espanha assistir a uma tourada e mais tarde, em casa de Almodóvar,  descansaríamos numa cama para três.</p>
+
+<p>Nas terras da Rainha, pesquisaria na Enciclopédia e com pontualidade Britânica iria ao chá das cinco com Shakespeare e Sherlock. Convidaria Rimbaud para um bate papo na Gallerie La Fayette e numa sexta à tarde me conectaria com Belo Horizonte, aonde iria ao clube da esquina, tomar um café com bytes em companhia de Milton e Lô Borges.</p>
+
+<p>Ah, se eu fosse virtual! Se eu fosse virtual, teria memória sem limites e poderia guardar tudo do passado e do presente. Então, me presentearia com um álbum dos Mutantes. Seria amigo de Vinícius, de Chico e de Janis Joplin. Com Lennon e McCartney, Pena Branca e Xavantinho, formaria uma banda larga inusitada e tocaríamos juntos em MP3. Seria virtual, mas com sentimentos e, com Noel e Adoniram, choraria melosas canções de amor numa rádio digital.  Mesclaria Pixinguinha e Marisa Monte em uníssono, cantando Rosa, em poesia não em prosa, para fazer alguém feliz. Se eu fosse virtual, Bach me ensinaria que na música, a nota codifica o som, e eu o explicaria que na informática, o bit codifica a ação.</p>
+
+<p>Se eu fosse virtual e cometesse crimes, Dostoievski seria meu advogado e meus castigos minimizados. Poderia até ser processado, mas por processadores, que me mandariam pra Alcatraz. Lá eu escreveria minhas memórias do cárcere e um postal eletrônico para Marco Polo. Planejaria uma fuga lá para o reino de Khan, a quem eu contaria de minhas andanças pelas terras do sem fim. Depois, criaria um portal de games para jogar Dama com as Camélias e enviaria flores virtuais para Madame Bovary. Digitalizaria o amor, para que minha musa não guardasse de mim apenas impressões digitais e fundaria com Gullar a Academia Brasileira de Bytes. Não seria um Highlander, mas seria imortal.</p>
+
+<p>Se eu fosse virtual, simularia o meu Taj Mahal, onde leria As mil e uma noites em uma só, deitado confortavelmente em minha rede. Iria ao Louvre e admiraria cada píxel da Mona Lisa. Materializaria-me junto ao túmulo de Salvador e o tiraria dali para meu alívio e para a persistência de sua memória. Gravaria em placas homenagens a Sebastião Salgado, Picasso e Caetano constatando que a Guernica é aqui. Aprenderia com Freud sobre Édipo e o Ego num site de psicologia e entenderia que quando os sonhos assumem forma concreta, surge a beleza. Seria menino e correria Brasil afora em busca de pica-paus amarelos ou de uirapurus cantantes. Pularia carniça nas pinceladas de Portinari em companhia de Bardi e me deixaria deslizar nas curvas generosas de Niemeyer. Imprimiria elogios de louvor á brasilidade de Macunaíma e Mário de Andrade me convidaria para um banquete antropofágico em casa de Tarsila, numa mensagem com a Muiraquitã em anexo,.</p>
+
+<p>Se eu fosse virtual, conversaria com Da Vinci em código e compilaria com Einstein  o quântico dos contos . Instalaria-me com Clarice em uma rede e a ouviria explicar sobre como (d)escrever o amor. Entenderia grego, português, inglês e outras línguas porque armazenaria todas as línguas na memória. Entraria nos arquivos do FBI, do DOPS, do SNI e da CIA, de onde hackearia informações sigilosas e as compartilharia com Henfil e Betinho. Criaria uma comunidade alternativa no Orkut e Raul Seixas seria o síndico.  Em uma página de poesia, jogaria conversa fora com Drummond, depois andaríamos por uma rua qualquer de Itabira, e no meio do caminho, nos assentaríamos  em um banco de dados  também qualquer para escrever às crianças.</p>
+
+<p>e eu fosse virtual, programaria com Júlio Verne, dez voltas ao redor da Terra, à velocidade de um download, num Led Zeppelin amarelo. Buscaria no Google um trabalho para Marx e trocaríamos informações sobre workgroups. Após o almoço, Newton me ofereceria uma maçã e eu o convidaria a ensinar física aos engenheiros da Apple por videoconferência. Se eu fosse virtual, ao envelhecer, não me preocuparia com a forma física e nem sofreria cirurgias plásticas ou lipoaspiração. No máximo, Ivo Pitangui me atenderia em uma clínica de upgrades e eu sendo velho, não morreria. Bastaria um update, um download, e eu me renovaria como a Fênix. Tudo isso seria possível se Deus, o criador, fosse programador e, se no ato de me criar, tivesse feito um software, não um escritor. Ah, se eu fosse virtual.</p>
+
+<p><img src="https://picsum.photos/800/300" alt="alt" /></p>
+
+
+<div class="meu-link-final" style="margin-top: 30px;">
+    <hr>
+    <p>Neste blog seus comentários são importantes! Quer comentar este texto ou receber os textos novos? 
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScXsZBoHP2INZIwCS55eciA6bmzmt1wRH5-bU2lgluRKK5gAA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Clique aqui</a>.</p>
+  </div>
+    
+
+  <!-- Botões de Compartilhamento -->
+  <section class="share-section">
+    <span class="share-title">Compartilhar:</span>
+    <div class="share-buttons">
+      <!-- WhatsApp -->
+      <a href="https://api.whatsapp.com/send?text=Se+eu+fosse+virtual%20https://makinadeideias.github.io/blog/2003/01/10/se-eu-fosse-virtual/" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-wa" 
+         aria-label="Compartilhar no WhatsApp"
+         title="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <!-- E-mail -->
+      <a href="mailto:?subject=Se+eu+fosse+virtual&body=Confira%20este%20artigo:%20https://makinadeideias.github.io/blog/2003/01/10/se-eu-fosse-virtual/" 
+         class="share-btn share-mail" 
+         aria-label="Compartilhar via E-mail"
+         title="E-mail">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-ig" 
+         aria-label="Instagram"
+         title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+  </section>
+  <!-- Seção Leia Também -->
+  <section class="related-posts-section">
+    <h2 class="related-title">Leia também</h2>
+    <ul class="related-posts-list">
+      
+      
+      
+        <li class="related-post-item">
+          <a href="/blog/2026/12/02/morrer/">Morrer não é perder a vida</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2026/09/17/ia-eleicao/">IA, eleições e o direito à verdade</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2012/01/13/Santiago-66-a-83/">Santiago - 66 a 83</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2026/09/02/teoria/">Tenho uma teoria</a>
+        </li>
+      
+    </ul>
+  </section>
+
+  <div class="post-back">
+    <a href="/blog/">&larr; Voltar para o blog</a>
+  </div>
+</article>
+<div class="rodape-post">
+  <!-- Seu código de compartilhar e leia também aqui -->
+</div>
+    </main>
+
+    <footer class="footer">
+      <hr class="sep">
+      <p>&copy; 2026 Flávio Martins · Publicado com Jekyll</p>
+    </footer>
+  </div>
+
+  <script>
+    const themeBtn = document.getElementById('theme-btn');
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const nextTheme = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      localStorage.setItem('theme', nextTheme);
+    });
+  </script>
+</body>
+</html>

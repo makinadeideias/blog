@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Namoro virtual | A cabeça da Mákina</title>
+  
+  <style>
+    /* 1. Aplica a fonte monoespaçada em todos os elementos do site */
+    body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+      font-family: "Courier New", Courier, ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace !important;
+    }
+
+    /* =========================================
+       2. CORES DO LIGHT MODE (Mais escuro)
+       ========================================= */
+    
+    html[data-theme="light"] body,
+    html[data-theme="light"] p,
+    html[data-theme="light"] h1,
+    html[data-theme="light"] h2,
+    html[data-theme="light"] h3,
+    html[data-theme="light"] h4,
+    html[data-theme="light"] h5,
+    html[data-theme="light"] h6,
+    html[data-theme="light"] li,
+    html[data-theme="light"] span,
+    html[data-theme="light"] div {
+      color: #1a1a1a !important; 
+    }
+
+    /* =========================================
+       3. CORES DO DARK MODE
+       ========================================= */
+    
+    html[data-theme="dark"] body {
+      background-color: #222222 !important; 
+      color: #e8e8e8 !important; 
+    }
+
+    html[data-theme="dark"] h1,
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] h3,
+    html[data-theme="dark"] p {
+      color: #e8e8e8 !important;
+    }
+
+    html[data-theme="dark"] a,
+    html[data-theme="dark"] .note-title,
+    html[data-theme="dark"] .menu-perfil a {
+      color: #6699ff !important; 
+    }
+
+    html[data-theme="dark"] .note-date,
+    html[data-theme="dark"] time,
+    html[data-theme="dark"] .section-title {
+      color: #a0a0a0 !important;
+    }
+  </style>
+
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (systemPrefersDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Courier Prime + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="/blog/assets/css/style.css">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Namoro virtual | A cabeça da Mákina</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Namoro virtual" />
+<meta name="author" content="Flávio Martins" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Tudo aconteceu num cybercafé. Ela era teen e amava um chat. Ele era hacker e estudava sistemas. Marcaram um encontro na Café com Bytes, uma mistura de café, boate e ponto de encontro dos usuários de computador. Ela foi de micro-saia, laptop vermelho e sapatos salto alto. Ele foi de walk-machine, óculos escuros, aro de tartaruga. Entrou, escaneou a área do bar e a localizou perto da máquina de refrigerante. Se reconheceram pelas fotos que exibiam na Internet. Cumprimentaram-se e ele viu que não precisava perguntar como ela era. Instalaram-se numa giratória e pediram um suco natural. Tudo cooperava para…" />
+<meta name="twitter:description" property="og:description" content="Tudo aconteceu num cybercafé. Ela era teen e amava um chat. Ele era hacker e estudava sistemas. Marcaram um encontro na Café com Bytes, uma mistura de café, boate e ponto de encontro dos usuários de computador. Ela foi de micro-saia, laptop vermelho e sapatos salto alto. Ele foi de walk-machine, óculos escuros, aro de tartaruga. Entrou, escaneou a área do bar e a localizou perto da máquina de refrigerante. Se reconheceram pelas fotos que exibiam na Internet. Cumprimentaram-se e ele viu que não precisava perguntar como ela era. Instalaram-se numa giratória e pediram um suco natural. Tudo cooperava para…" />
+<link rel="canonical" href="https://makinadeideias.github.io/blog/2003/01/10/namoro/" />
+<meta property="og:url" content="https://makinadeideias.github.io/blog/2003/01/10/namoro/" />
+<meta property="og:site_name" content="A cabeça da Mákina" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2003-01-10T08:00:00-02:00" />
+<meta property="article:modified_time" content="2003-01-10T08:00:00-02:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Namoro virtual" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Flávio Martins"},"dateModified":"2003-01-10T08:00:00-02:00","datePublished":"2003-01-10T08:00:00-02:00","description":"Tudo aconteceu num cybercafé. Ela era teen e amava um chat. Ele era hacker e estudava sistemas. Marcaram um encontro na Café com Bytes, uma mistura de café, boate e ponto de encontro dos usuários de computador. Ela foi de micro-saia, laptop vermelho e sapatos salto alto. Ele foi de walk-machine, óculos escuros, aro de tartaruga. Entrou, escaneou a área do bar e a localizou perto da máquina de refrigerante. Se reconheceram pelas fotos que exibiam na Internet. Cumprimentaram-se e ele viu que não precisava perguntar como ela era. Instalaram-se numa giratória e pediram um suco natural. Tudo cooperava para…","headline":"Namoro virtual","mainEntityOfPage":{"@type":"WebPage","@id":"https://makinadeideias.github.io/blog/2003/01/10/namoro/"},"url":"https://makinadeideias.github.io/blog/2003/01/10/namoro/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+        <h1 class="logo" style="margin: 0;">
+          <a href="/blog/">A cabeça da Mákina</a>
+        </h1>
+        
+
+
+        <button id="theme-btn" class="theme-btn" aria-label="Alternar tema" type="button" style="margin-left: auto;">
+          <!-- Ícone do Sol (Modo Claro) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Ícone da Lua (Modo Escuro) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <hr class="sep">
+    </header>
+
+    <main class="content">
+      <article class="post-single">
+  <header class="post-header">
+    <div class="post-meta">
+      <time>10 de Jan de 2003</time>
+      <span class="meta-sep">·</span>
+      <span class="post-author">Flávio Martins</span>
+    </div>
+
+    <h1 class="post-title">Namoro virtual</h1>
+
+    <!-- Tags posicionadas abaixo do título -->
+    
+  </header>
+    <p>Tudo aconteceu num cybercafé. Ela era teen e amava um chat. Ele era hacker e estudava sistemas. Marcaram um encontro na Café com Bytes, uma mistura de café, boate e ponto de encontro dos usuários de computador. Ela foi de micro-saia, laptop vermelho e sapatos salto alto. Ele foi de walk-machine, óculos escuros, aro de tartaruga. Entrou, escaneou a área do bar e a localizou perto da máquina de refrigerante. Se reconheceram pelas fotos que exibiam  na Internet. Cumprimentaram-se e ele viu que não precisava perguntar como ela era. Instalaram-se numa giratória e pediram um suco natural. Tudo cooperava para o encontro e o ambiente era compatível. Falaram das imagens que criaram um do outro, do tempo e da nova configuração política mundial depois da guerra, mas tudo soava muito superficial. A verdade é que a conversa estava uma chatice. Nada a ver com o Chat onde sempre tinham assunto.Olhavam-se envergonhados e ficaram horas compartilhando o suco invisível que acabara há muito tempo. Até que ele sugeriu um programa diferente e ela aceitou.Foram para o reservado, no nível de cima do bar. Haviam pcs conectados em cabines individuais e o som ambiente tocava “Nunca te vi sempre te amei” da Broadband, o novo mp3 que era um record nos sites de download. Ele se assentou de frente pra um pc compaqto, enquanto ela alisava os cabelos com um pentium de lítio. Ela ligou o laptop, ele já estava on-line e conectaram-se.  Virtualmente iniciaram o namoro teclando elogios, depois ele a convidou para visitá-lo em casa. Ela tinha duas opções; não e ficar no bar e sim, continuar. Preferiu a segunda opção e foram para o endereço dele.</p>
+
+<p><img src="https://picsum.photos/800/300" alt="alt" /></p>
+
+<p>Era uma casa muito grande mobiliada com muitos arquivos e algumas janelas sobrepostas, parecendo um office moderno. Na casa havia um cômodo especial. Era uma área de trabalho pequena, mas pintada em branco e azul tinha-se a impressão que era maior. Na sala ele ligou o DVD e colocou um disco no dispositivo. Era o filme “ICQ – Episodio I seek you”. Assentaram-se num banco de dados que ali havia e assistiam ao filme trocando carícias. Minutos depois ele disse que iria à despensa buscar algo para comer. Não achou o milho de pipoca, embora soubesse que havia armazenado mais que o suficiente. Optou por um chocolate em placas. Ela ainda estava sentada, mas não parecia interessada no filme. Ele como que por efeito mágico tira do bolso um anel de cristal liquido, que ela recebe estupefata enquanto come o chocolate. Beijaram-se contidamente, mas ele sabia que as mulheres têm os mesmos códigos, apenas a combinação poderia ser diferente. Ela apertou a orelha dele e sussurrou algo sobre um local mais à vontade. Ele como em automático a arrastou  para outro compartimento com um wallpaper amarelinho claro. Era seu gabinete. Ele abriu uma pasta, tirou uma proteção antivírus e assoviou. Carregando-a, deitou-a na rede acoplada no cômodo e retirou o pesado boot que estava calçado. Amam-se virtualmente. No ápice da conexão amorosa eles fazem leituras dos próprios pensamentos através de um prolongado movimento de olho no olho. Amam-se novamente e toda a interação é reiniciada. Todos os sentidos são ativados pelo tato através das relações neurais. Isso traz às suas memórias uma sensação nada virtual. A ação sexual é realizada pela terceira vez, esta porém, numa webcama, que estava atrás de uma pesada porta serial. Dormem.</p>
+
+<p>Ele acorda preguiçosamente e num impulso analisa a cama à procura dela. Não encontra e rastreia o quarto. Ela se foi. Tomou algum caminho que ele não sabia qual. Escapou de sua rede enquanto ele hibernava. Tudo que compartilharam estava no passado, mas não seria esquecido como um papel na lixeira e nem ele queria deletar isso da memória.Tinha perdido-a e teria que recuperá-la, mesmo sem saber qual foi seu erro. Ainda sonolento ele maquina uma forma de reconquistá-la. Talvez enviasse flores. Talvez a convidasse a ir ao sitio, lá ele tinha uma torre onde poderiam simular Rapunzel. Talvez se acendesse uma tela Jesus poderia salvar a relação. Adormeceu novamente processando informações sobre como atraí-la.</p>
+
+<p>No mundo virtual é assim, após cada encontro é preciso reiniciar.</p>
+
+<h4 id="este-conto-foi-tema-de-redação-do-vestibular-da-universidade-estadual-de-maringá-em-2005">*Este conto foi tema de redação do vestibular da Universidade Estadual de Maringá em 2005</h4>
+
+
+
+<div class="meu-link-final" style="margin-top: 30px;">
+    <hr>
+    <p>Neste blog seus comentários são importantes! Quer comentar este texto ou receber os textos novos? 
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScXsZBoHP2INZIwCS55eciA6bmzmt1wRH5-bU2lgluRKK5gAA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Clique aqui</a>.</p>
+  </div>
+    
+
+  <!-- Botões de Compartilhamento -->
+  <section class="share-section">
+    <span class="share-title">Compartilhar:</span>
+    <div class="share-buttons">
+      <!-- WhatsApp -->
+      <a href="https://api.whatsapp.com/send?text=Namoro+virtual%20https://makinadeideias.github.io/blog/2003/01/10/namoro/" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-wa" 
+         aria-label="Compartilhar no WhatsApp"
+         title="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <!-- E-mail -->
+      <a href="mailto:?subject=Namoro+virtual&body=Confira%20este%20artigo:%20https://makinadeideias.github.io/blog/2003/01/10/namoro/" 
+         class="share-btn share-mail" 
+         aria-label="Compartilhar via E-mail"
+         title="E-mail">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-ig" 
+         aria-label="Instagram"
+         title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+  </section>
+  <!-- Seção Leia Também -->
+  <section class="related-posts-section">
+    <h2 class="related-title">Leia também</h2>
+    <ul class="related-posts-list">
+      
+      
+      
+        <li class="related-post-item">
+          <a href="/blog/2026/09/02/teoria/">Tenho uma teoria</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2007/01/03/receita/">Receita para ser feliz</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2026/09/05/correntes/">Quem tem medo sai da frente</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2018/03/04/isee/">I see</a>
+        </li>
+      
+    </ul>
+  </section>
+
+  <div class="post-back">
+    <a href="/blog/">&larr; Voltar para o blog</a>
+  </div>
+</article>
+<div class="rodape-post">
+  <!-- Seu código de compartilhar e leia também aqui -->
+</div>
+    </main>
+
+    <footer class="footer">
+      <hr class="sep">
+      <p>&copy; 2026 Flávio Martins · Publicado com Jekyll</p>
+    </footer>
+  </div>
+
+  <script>
+    const themeBtn = document.getElementById('theme-btn');
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const nextTheme = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      localStorage.setItem('theme', nextTheme);
+    });
+  </script>
+</body>
+</html>

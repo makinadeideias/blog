@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O vento que beija-flor | A cabeça da Mákina</title>
+  
+  <style>
+    /* 1. Aplica a fonte monoespaçada em todos os elementos do site */
+    body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+      font-family: "Courier New", Courier, ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace !important;
+    }
+
+    /* =========================================
+       2. CORES DO LIGHT MODE (Mais escuro)
+       ========================================= */
+    
+    html[data-theme="light"] body,
+    html[data-theme="light"] p,
+    html[data-theme="light"] h1,
+    html[data-theme="light"] h2,
+    html[data-theme="light"] h3,
+    html[data-theme="light"] h4,
+    html[data-theme="light"] h5,
+    html[data-theme="light"] h6,
+    html[data-theme="light"] li,
+    html[data-theme="light"] span,
+    html[data-theme="light"] div {
+      color: #1a1a1a !important; 
+    }
+
+    /* =========================================
+       3. CORES DO DARK MODE
+       ========================================= */
+    
+    html[data-theme="dark"] body {
+      background-color: #222222 !important; 
+      color: #e8e8e8 !important; 
+    }
+
+    html[data-theme="dark"] h1,
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] h3,
+    html[data-theme="dark"] p {
+      color: #e8e8e8 !important;
+    }
+
+    html[data-theme="dark"] a,
+    html[data-theme="dark"] .note-title,
+    html[data-theme="dark"] .menu-perfil a {
+      color: #6699ff !important; 
+    }
+
+    html[data-theme="dark"] .note-date,
+    html[data-theme="dark"] time,
+    html[data-theme="dark"] .section-title {
+      color: #a0a0a0 !important;
+    }
+  </style>
+
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (systemPrefersDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Courier Prime + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="/blog/assets/css/style.css">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>O vento que beija-flor | A cabeça da Mákina</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="O vento que beija-flor" />
+<meta name="author" content="Flávio Martins" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Diolinda vivia numa fazenda muito distante da cidade. Naquele tempo as pessoas moravam bem distantes umas das outras. Assim, quando queriam visitar os parentes, tinham que andar muitas léguas a cavalo, pois quase ninguém tinha carro. Diolinda era apaixonada por seus avós maternos. Seu Lino e dona Lena eram meeiros na fazenda dos Lopes, mais ou menos uns 18 quilômetros da casa de Diolinda. A menina gostava de ir à casa da avó que a mimava muito e sempre fazia biscoito de polvilho e broa de milho. Diolinda não tinha muitos amigos, pois como morava longe, passava o dia entre…" />
+<meta name="twitter:description" property="og:description" content="Diolinda vivia numa fazenda muito distante da cidade. Naquele tempo as pessoas moravam bem distantes umas das outras. Assim, quando queriam visitar os parentes, tinham que andar muitas léguas a cavalo, pois quase ninguém tinha carro. Diolinda era apaixonada por seus avós maternos. Seu Lino e dona Lena eram meeiros na fazenda dos Lopes, mais ou menos uns 18 quilômetros da casa de Diolinda. A menina gostava de ir à casa da avó que a mimava muito e sempre fazia biscoito de polvilho e broa de milho. Diolinda não tinha muitos amigos, pois como morava longe, passava o dia entre…" />
+<link rel="canonical" href="https://makinadeideias.github.io/blog/2022/12/31/beijaflor/" />
+<meta property="og:url" content="https://makinadeideias.github.io/blog/2022/12/31/beijaflor/" />
+<meta property="og:site_name" content="A cabeça da Mákina" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2022-12-31T07:00:00-03:00" />
+<meta property="article:modified_time" content="2022-12-31T07:00:00-03:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="O vento que beija-flor" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Flávio Martins"},"dateModified":"2022-12-31T07:00:00-03:00","datePublished":"2022-12-31T07:00:00-03:00","description":"Diolinda vivia numa fazenda muito distante da cidade. Naquele tempo as pessoas moravam bem distantes umas das outras. Assim, quando queriam visitar os parentes, tinham que andar muitas léguas a cavalo, pois quase ninguém tinha carro. Diolinda era apaixonada por seus avós maternos. Seu Lino e dona Lena eram meeiros na fazenda dos Lopes, mais ou menos uns 18 quilômetros da casa de Diolinda. A menina gostava de ir à casa da avó que a mimava muito e sempre fazia biscoito de polvilho e broa de milho. Diolinda não tinha muitos amigos, pois como morava longe, passava o dia entre…","headline":"O vento que beija-flor","mainEntityOfPage":{"@type":"WebPage","@id":"https://makinadeideias.github.io/blog/2022/12/31/beijaflor/"},"url":"https://makinadeideias.github.io/blog/2022/12/31/beijaflor/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+        <h1 class="logo" style="margin: 0;">
+          <a href="/blog/">A cabeça da Mákina</a>
+        </h1>
+        
+
+
+        <button id="theme-btn" class="theme-btn" aria-label="Alternar tema" type="button" style="margin-left: auto;">
+          <!-- Ícone do Sol (Modo Claro) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Ícone da Lua (Modo Escuro) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <hr class="sep">
+    </header>
+
+    <main class="content">
+      <article class="post-single">
+  <header class="post-header">
+    <div class="post-meta">
+      <time>31 de Dec de 2022</time>
+      <span class="meta-sep">·</span>
+      <span class="post-author">Flávio Martins</span>
+    </div>
+
+    <h1 class="post-title">O vento que beija-flor</h1>
+
+    <!-- Tags posicionadas abaixo do título -->
+    
+  </header>
+    <p>Diolinda vivia numa fazenda muito distante da cidade. Naquele tempo as pessoas moravam bem distantes umas das outras. Assim, quando queriam visitar os parentes, tinham que andar muitas léguas a cavalo, pois quase ninguém tinha carro. Diolinda era apaixonada por seus avós maternos. Seu Lino e dona Lena eram meeiros na fazenda dos Lopes, mais ou menos uns 18 quilômetros da casa de Diolinda. A menina gostava de ir à casa da avó que a mimava muito e sempre fazia biscoito de polvilho e broa de milho. Diolinda não tinha muitos amigos, pois como morava longe, passava o dia entre ir à escola pela manhã e ajudar na lida da fazenda, depois do almoço. Seus amigos eram seus avós. Nesse tempo os avós eram pessoas muito respeitadas. Eram como se fossem pais dos netos.</p>
+
+<p>Vó Lena gostava muito de contar histórias. Muitas histórias eram reais, outras inventadas ou ouvidas de pessoas antigas, do bisavô do bisavô do bisavô. Dió adorava ouvir Vó Lena contando estórias e histórias. Vó Lena era uma cabocla muito das corajosas. Só tinha medo de taruíra e de alma penada. Dió ficava horas ouvindo a avó enquanto comia os quitutes que ela guardava num embornal.</p>
+
+<p>Na roça, sempre que um vizinho visitava o outro, era costume contar estórias antigas e beber uma cachacinha. Diolinda, que tinha o apelido de Dió, como era menina mulher, não bebia, mas gostava muito de ouvir as estórias. Ao redor de uma fogueira ou na rabeira do fogão de lenha sempre tinha um amigo ou conhecido contando as aventuras ou desventuras dos caboclos da roça.  Ora era um sujeito que fez pacto com o sassafrás, ora era alguém que tinha colhido a maior mandioca da terra. Contaram de um sonho que as pessoas antigas tinham, como prenúncio de morte. Era um sonho com um tal de um anel de prata. Esse aí, era batata. Não contava um dia inteiro e alguém morria. Dió ouvia atenta as estórias e não se lembrava de ter tido esse sonho.</p>
+
+<p>Os pais de Dió, não deixavam que a menina ficasse acordada até muito tarde. Era sempre a mesma coisa. Ir pra escola, ajudar os pais na roça, acender o fogão de lenha e tomar banho de água esquentada para que, logo depois das seis da tarde, ir dormir. Tinha vez que ela podia ficar sentada na rabeira do fogão de lenha comendo milho assado e conversando sobre a vida, sobre a lida. De outras vezes ela ficava na sala ajudando a mãe a coser e remendar camisas e calças do pai. Os irmãos de Dió eram todos homens mais velhos que ela e, por isso ela era meio sozinha, largada. Quem dava ligança mesmo pra ela era a mãe e os avós.</p>
+
+<p>Dió passava os dias pensando em voltar à casa da Vó Lena. O pai dela sempre dizia que Dió gostava estava é caçando indaca, já que a avó morava muito longe. Mas Dió foi pra casa da Vó Lena no feriado de Semana Santa. Ficou por lá quase a semana toda. A avó gostava quando a neta ia. Ficavam até tarde na noite bestando na beira do fogão contando causos. Dió via na avó a esperança de ser feliz. A avó era bacana, pessoa supimpa mesmo. Embora fosse velha e morasse muito longe, era uma senhora bem nos trinques. Tinha uma charrete enfeitada de laços vermelhos, usada para ir À cidade e uma máquina de costura Singer, sua maior paixão.  Vó Lena cozinhava muito bem e era uma grande pescadora. Dió e a avó ficavam horas e horas morgando na beirada do rio jogando conversa fora e dando banho em minhoca. Para o avô, diziam que iam pescar, mas o avô sabia que era apenas um dispiste para ficarem proseando e falando pelos cotovelos.</p>
+
+<p>Vó Lena era uma avó diferente. Virava criança quando estava no meio da molecada. Com Dió, Vó Lena se perdia com tantas coisas que queria fazer para agradar a neta. Contava causos e se derretia toda pra neta. Brincava de amarelinha e ensinava a Dió a coser e a cozinhar. Dió gostava disso. Na noite de segunda-feira Santa pediu à neta pra guardar um segredo. Vó Lena estava muito doente. Não tinha raiz de mato ou chá que desse jeito. Era coisa do coração. O coração dela tava meio banquirroto, meio fraco assim e ela estava sentindo umas tonturas. Mas havia de passar, garantia a avó. Dió dormiu preocupada e sonhou que estava no meio de um roseiral com um beija-flor. O bichinho lhe entregava um anel de prata que estava preso no bico. De repente, quando Dió pôs o anel no dedo, bateu um vento meio norte assim, bem forte mesmo que aos poucos foi enfraquecendo, esmaecendo. Quando o vento parou de vez, Dió não viu mais o beija-flor. Só sentiu um perfume assim desses de roça, com aquele cheirinho bom de mato.</p>
+
+<p>Na terça-feira Santa Vó Lena acordou cedo e preparou o café da manhã preferido de Dió: bolo de milho com queijo, biju de mandioca, biscoito de polvilho e café coado na hora. Dió acordou só com o cheiro forte do café. Esfregou os olhos com água da bica e foi se sentar à beira do fogão, perto da avó. Dió nem se lembrava mais do sonho. Vó Lena estava estranha nesse dia. Tomava seu café com calma e muito pensativa. Dió pensou: - “a vó hoje tá com o ovo atravessado”. Ficaram por ali bem uns minutos. Dió falava com a avó que parecia nem pertencer a este mundo. A avó parecia estar pra lá de Bagdá, nem parecia prestar atenção na neta.</p>
+
+<p>Durante todo tempo Vó Lena ficou estranha. De vez em quando resmungava uma música bem antiga. Dió percebia isso, mas não sabia como ajudar. À hora do almoço Vó Lena ainda estava diferente. Almoçou em silêncio e assim ficou até terminar a refeição. Depois foi tirar um cochilo na rede dos fundos da casa. Daí a pouco Dió sentiu um vento suave com um baita cheirinho de mato ir entrando pela porta da casa, subindo lá dos lados do riachão, indo lá para os fundos, onde estava a rede da avó.</p>
+
+<p>À tardinha Vô Lino foi chamar Vó Lena, mas ela não respondeu. Não acordou mais. Vó Lena foi-se como veio. Calma, serena e em silêncio. Dió nada sabia de morte. A avó lhe deixara um baú. Dentro dele havia um conjunto de material de costura com um dedal amarelinho, um caderninho de anotações com receitas antigas de broa de milho e um anel de prata. Na capa do caderno, um beija-flor voava num roseiral.</p>
+
+
+<div class="meu-link-final" style="margin-top: 30px;">
+    <hr>
+    <p>Neste blog seus comentários são importantes! Quer comentar este texto ou receber os textos novos? 
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScXsZBoHP2INZIwCS55eciA6bmzmt1wRH5-bU2lgluRKK5gAA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Clique aqui</a>.</p>
+  </div>
+    
+
+  <!-- Botões de Compartilhamento -->
+  <section class="share-section">
+    <span class="share-title">Compartilhar:</span>
+    <div class="share-buttons">
+      <!-- WhatsApp -->
+      <a href="https://api.whatsapp.com/send?text=O+vento+que+beija-flor%20https://makinadeideias.github.io/blog/2022/12/31/beijaflor/" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-wa" 
+         aria-label="Compartilhar no WhatsApp"
+         title="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <!-- E-mail -->
+      <a href="mailto:?subject=O+vento+que+beija-flor&body=Confira%20este%20artigo:%20https://makinadeideias.github.io/blog/2022/12/31/beijaflor/" 
+         class="share-btn share-mail" 
+         aria-label="Compartilhar via E-mail"
+         title="E-mail">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-ig" 
+         aria-label="Instagram"
+         title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+  </section>
+  <!-- Seção Leia Também -->
+  <section class="related-posts-section">
+    <h2 class="related-title">Leia também</h2>
+    <ul class="related-posts-list">
+      
+      
+      
+        <li class="related-post-item">
+          <a href="/blog/2018/08/25/burro/">O velho, o menino e o burro</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2026/12/02/morrer/">Morrer não é perder a vida</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2018/10/20/acarne/">A carne</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2017/02/04/ebook/">The ebook is on the tablet</a>
+        </li>
+      
+    </ul>
+  </section>
+
+  <div class="post-back">
+    <a href="/blog/">&larr; Voltar para o blog</a>
+  </div>
+</article>
+<div class="rodape-post">
+  <!-- Seu código de compartilhar e leia também aqui -->
+</div>
+    </main>
+
+    <footer class="footer">
+      <hr class="sep">
+      <p>&copy; 2026 Flávio Martins · Publicado com Jekyll</p>
+    </footer>
+  </div>
+
+  <script>
+    const themeBtn = document.getElementById('theme-btn');
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const nextTheme = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      localStorage.setItem('theme', nextTheme);
+    });
+  </script>
+</body>
+</html>

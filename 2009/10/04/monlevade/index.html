@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>As curvas e o destino | A cabeça da Mákina</title>
+  
+  <style>
+    /* 1. Aplica a fonte monoespaçada em todos os elementos do site */
+    body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+      font-family: "Courier New", Courier, ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace !important;
+    }
+
+    /* =========================================
+       2. CORES DO LIGHT MODE (Mais escuro)
+       ========================================= */
+    
+    html[data-theme="light"] body,
+    html[data-theme="light"] p,
+    html[data-theme="light"] h1,
+    html[data-theme="light"] h2,
+    html[data-theme="light"] h3,
+    html[data-theme="light"] h4,
+    html[data-theme="light"] h5,
+    html[data-theme="light"] h6,
+    html[data-theme="light"] li,
+    html[data-theme="light"] span,
+    html[data-theme="light"] div {
+      color: #1a1a1a !important; 
+    }
+
+    /* =========================================
+       3. CORES DO DARK MODE
+       ========================================= */
+    
+    html[data-theme="dark"] body {
+      background-color: #222222 !important; 
+      color: #e8e8e8 !important; 
+    }
+
+    html[data-theme="dark"] h1,
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] h3,
+    html[data-theme="dark"] p {
+      color: #e8e8e8 !important;
+    }
+
+    html[data-theme="dark"] a,
+    html[data-theme="dark"] .note-title,
+    html[data-theme="dark"] .menu-perfil a {
+      color: #6699ff !important; 
+    }
+
+    html[data-theme="dark"] .note-date,
+    html[data-theme="dark"] time,
+    html[data-theme="dark"] .section-title {
+      color: #a0a0a0 !important;
+    }
+  </style>
+
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (systemPrefersDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Courier Prime + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="/blog/assets/css/style.css">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>As curvas e o destino | A cabeça da Mákina</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="As curvas e o destino" />
+<meta name="author" content="Flávio Martins" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz" />
+<meta name="twitter:description" property="og:description" content="O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz" />
+<link rel="canonical" href="https://makinadeideias.github.io/blog/2009/10/04/monlevade/" />
+<meta property="og:url" content="https://makinadeideias.github.io/blog/2009/10/04/monlevade/" />
+<meta property="og:site_name" content="A cabeça da Mákina" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2009-10-04T07:00:00-03:00" />
+<meta property="article:modified_time" content="2009-10-04T07:00:00-03:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="As curvas e o destino" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Flávio Martins"},"dateModified":"2009-10-04T07:00:00-03:00","datePublished":"2009-10-04T07:00:00-03:00","description":"O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz","headline":"As curvas e o destino","mainEntityOfPage":{"@type":"WebPage","@id":"https://makinadeideias.github.io/blog/2009/10/04/monlevade/"},"url":"https://makinadeideias.github.io/blog/2009/10/04/monlevade/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+        <h1 class="logo" style="margin: 0;">
+          <a href="/blog/">A cabeça da Mákina</a>
+        </h1>
+        
+
+
+        <button id="theme-btn" class="theme-btn" aria-label="Alternar tema" type="button" style="margin-left: auto;">
+          <!-- Ícone do Sol (Modo Claro) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Ícone da Lua (Modo Escuro) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <hr class="sep">
+    </header>
+
+    <main class="content">
+      <article class="post-single">
+  <header class="post-header">
+    <div class="post-meta">
+      <time>04 de Oct de 2009</time>
+      <span class="meta-sep">·</span>
+      <span class="post-author">Flávio Martins</span>
+    </div>
+
+    <h1 class="post-title">As curvas e o destino</h1>
+
+    <!-- Tags posicionadas abaixo do título -->
+    
+  </header>
+    <blockquote>
+  <p>O conto premiado no Concurso Contos de caminhoneiros da Mercedes Benz</p>
+</blockquote>
+
+<p>Passei pelos quatro cantos da vida, viajei por todos os rincões desse país. Fui á maioria das fronteiras. Corri mundo, acelerei. Fiz tantas curvas que um corpo de mulher jamais poderia acompanhar e ainda assim não encontrei um amor. Procurei em postos, pousadas, vilas, cidades e estradas. Nunca encontrei ninguém. Claro que sempre me dei bem com as mulheres, sempre tive uma a meu lado. Às vezes mais de uma, tive até uma mulher que abandonei quando contou que estava grávida. Mas amor mesmo: nada.</p>
+
+<p>Saindo de São Paulo indo pra Vitória um caminho louco de 365 curvas apertadas subindo pra Monlevade. Sempre que fazia esse caminho ficava endoidecido. Se dormir cai em ribanceira ou perde a carga. Estradinha perigosa essa. Era madrugada, meio vesgo de sono e muito cansado da viagem resolvi parar numa pousada para desarriar os ossos e tomar um café. Desci do trucão, levei comigo o trabuco e o balde d’água. Desanuviei os olhos com as costas da mão e caminhei para o banheiro fedorento do lado de fora da pousada. Fiz as necessidades e enchi o balde com uma água barrenta e voltei pro trução pra dar uma lavada no parabrisa. Ia voltar à pousada para encher a garrafa de café quando uma mão frienta e macia tocou meu ombro:</p>
+
+<p>-Oi moço, me dá uma carona?</p>
+
+<p>Como falar não pra uma vozinha melosa daquela?</p>
+
+<p>-Pra onde você vai menina, num gosto de dar carona não, hein!</p>
+
+<p>Tô sem rumo moço, mas quero chegar em Valadares pra achar minha mãe e pegar meus documentos.
+Oh, nem pensar. Mulher na boléia de caminhão só dá problema. Nem vou pra Valadares.
+Tem problema nada não moço. Me leva até Ipatinga que tá bom.
+Espera aí fora que vou comer alguma coisa.</p>
+
+<p>Fui à pousada e comprei o café, um pão com lingüiça pra mim e um pingado com pão de queijo pra dona.
+Ela me esperava sentada nos degraus da boléia. Ao vê-la senti uma coisa que não tem explicação. Um calafrio, um vento lateral que me arrepiou a espinha. Abri a porta pra ela que logo se acomodou e começou a sorver o leite com café como se nunca tivesse bebido coisa melhor. Eu não via mulher há mais de 30 dias. Nunca me casei e minha casa era o trucão. Ela era mineira de Guanhães e a mãe desaparecera há 5 anos deixando pra ela apenas as roupas e uma foto.O pai ela nunca conheceu . A menina era novinha, se muito 20 anos. Contou de suas andanças tentando achar a mãe e do quanto tinha sofrido mundo afora. Um dia reconheceu a mãe na TV numa reportagem sobre os flagelados das enchentes. Estava em Valadares. Desde então 3 meses se passaram e ela, a filha tentava reencontrar a mãe e sem dinheiro, ia pedindo carona pra chegar a seu destino..</p>
+
+<p>-O senhor é casado, tem filhos moço?</p>
+
+<p>Sua voz era tão cândida quanto uma estrada sem buracos. Eu não respondi e perguntei de supetão:</p>
+
+<p>-E você, não quis se casar não? Onde está seu marido?</p>
+
+<p>-Não tenho marido, não tenho ninguém. Só quero encontrar minha mãe pra gente ficar junto. Vida sem família é triste né?</p>
+
+<p>Acelerei por uns 100 km sem dizer uma palavra. Ela dormiu e se encostou no meu ombro. Parei o caminhão e a cobri com a manta de São Cristóvão que ficava atrás do banco. Nunca tinha coberto mulher nenhuma com aquela manta. Nem nunca tinha dado carona a uma mulher sem pensar em segundas intenções. Não sei porque, com essa era diferente. Gostei dela de cara.</p>
+
+<p>Perto de Santa Bárbara um engarrafamento indicava acidente na pista. Um outro caminhão tinha passado pra outra pista e atingido um ônibus na lateral. Parei o trucão e ofereci ajuda, mas não havia muito o que fazer. Os passageiros do ônibus estavam do lado de fora e no tumulto alguém estava ferido no chão esperando por socorro. Fui ver. Era uma mulher de uns 50 anos. Ainda estava viva e olhando pra mim disse:</p>
+
+<p>-Geromo, cuide bem da menina. Não abandone. Cuide dela. Ela é sua sorte e seu destino.</p>
+
+<p>Senti isso dentro de mim. A senhora nem me conhecia e me chamava pelo nome dando conselho. Nem viu a moça no caminhão e falou dela. Estranho.O rosto dessa mulher não me era estranho. É isso, já a vi em algum lugar. Pouco depois ela faleceu. Senti um oco dentro de mim. Voltei pro caminhão e a menina ainda dormia. Arranquei e fui embora pensando nas voltas que a vida dá, nas palavras da senhora, no acidente, na menina. Gostava dela, me parecia tão próximo, tão carente. Decidi parar pra dormir assim que chegasse em Monlevade, mas não foi possível. Numa curva ao fim de uma descida forte meu trucão que sempre estava bem regulado perdeu os freios e fui obrigado a jogar a direção pra cima do barranco. O pneu chiou e o caminhão andou em um lado só e fez um L. Foi se arrastando por uns 50 metros e caiu ribanceira abaixo arrastado pelo peso da carga. No meio dessa bagunça a menina foi atirada pra fora da cabina e eu desmaiei.</p>
+
+<p>Acordei no dia seguinte no hospital. Havia quebrado uma perna e perdido muito sangue. Não poderia dirigir por um bom tempo. Lembrei da menina e perguntei ao médico. Ela havia morrido esmagada. Não tinham conseguido documentos nem pistas de endereço. Encontraram apenas uma carta presa nas mãos dela e que me trouxeram pra ler:</p>
+
+<p>“Alice, preciso ir embora. Você vai precisar do apoio do seu pai. Ele foi embora, mas logo você o encontrará. Ele é branco, alto e forte e tem uma tatuagem de São Cristóvão no peito. Olhos escuros como os seus e nunca me procurou desde que eu ainda te esperava. Ele se foi, mas sei que vai te amar tanto quanto eu. Não posso mais te esconder isso. Infelizmente não posso ficar com você. Seu pai é seu destino e sua sorte. Um beijo, sua mãe”</p>
+
+<p>Sozinho e apoiado numa muleta de madeira estou agora aqui, no banheiro do hospital, de frente para o espelho a me barbear. Não sei o que faço. Achei que nunca amei ninguém. Coisa estranha. Tive contato com muitas pessoas e nunca senti nada por nenhuma delas como senti por Alice. Estou novamente solitário. Quando melhorar volto pra estrada. Sigo meu caminho, mas me falta algo. Aliso meu São Cristóvão tatuado no peito e peço proteção. Agradeço pelo livramento. Que Deus me proteja. Fui salvo de um acidente e escapei da morte, mas agora sou escravo da saudade.</p>
+
+
+<div class="meu-link-final" style="margin-top: 30px;">
+    <hr>
+    <p>Neste blog seus comentários são importantes! Quer comentar este texto ou receber os textos novos? 
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScXsZBoHP2INZIwCS55eciA6bmzmt1wRH5-bU2lgluRKK5gAA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Clique aqui</a>.</p>
+  </div>
+    
+
+  <!-- Botões de Compartilhamento -->
+  <section class="share-section">
+    <span class="share-title">Compartilhar:</span>
+    <div class="share-buttons">
+      <!-- WhatsApp -->
+      <a href="https://api.whatsapp.com/send?text=As+curvas+e+o+destino%20https://makinadeideias.github.io/blog/2009/10/04/monlevade/" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-wa" 
+         aria-label="Compartilhar no WhatsApp"
+         title="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <!-- E-mail -->
+      <a href="mailto:?subject=As+curvas+e+o+destino&body=Confira%20este%20artigo:%20https://makinadeideias.github.io/blog/2009/10/04/monlevade/" 
+         class="share-btn share-mail" 
+         aria-label="Compartilhar via E-mail"
+         title="E-mail">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="share-btn share-ig" 
+         aria-label="Instagram"
+         title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+  </section>
+  <!-- Seção Leia Também -->
+  <section class="related-posts-section">
+    <h2 class="related-title">Leia também</h2>
+    <ul class="related-posts-list">
+      
+      
+      
+        <li class="related-post-item">
+          <a href="/blog/2012/01/08/Santiago-11-a-20/">Santiago - 11 a 20</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2024/10/01/davi/">Quais</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2012/12/25/Vem/">Vem!</a>
+        </li>
+      
+        <li class="related-post-item">
+          <a href="/blog/2017/02/04/ebook/">The ebook is on the tablet</a>
+        </li>
+      
+    </ul>
+  </section>
+
+  <div class="post-back">
+    <a href="/blog/">&larr; Voltar para o blog</a>
+  </div>
+</article>
+<div class="rodape-post">
+  <!-- Seu código de compartilhar e leia também aqui -->
+</div>
+    </main>
+
+    <footer class="footer">
+      <hr class="sep">
+      <p>&copy; 2026 Flávio Martins · Publicado com Jekyll</p>
+    </footer>
+  </div>
+
+  <script>
+    const themeBtn = document.getElementById('theme-btn');
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const nextTheme = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      localStorage.setItem('theme', nextTheme);
+    });
+  </script>
+</body>
+</html>

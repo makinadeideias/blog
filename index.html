@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início | A cabeça da Mákina</title>
+  
+  <style>
+    /* 1. Aplica a fonte monoespaçada em todos os elementos do site */
+    body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+      font-family: "Courier New", Courier, ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace !important;
+    }
+
+    /* =========================================
+       2. CORES DO LIGHT MODE (Mais escuro)
+       ========================================= */
+    
+    html[data-theme="light"] body,
+    html[data-theme="light"] p,
+    html[data-theme="light"] h1,
+    html[data-theme="light"] h2,
+    html[data-theme="light"] h3,
+    html[data-theme="light"] h4,
+    html[data-theme="light"] h5,
+    html[data-theme="light"] h6,
+    html[data-theme="light"] li,
+    html[data-theme="light"] span,
+    html[data-theme="light"] div {
+      color: #1a1a1a !important; 
+    }
+
+    /* =========================================
+       3. CORES DO DARK MODE
+       ========================================= */
+    
+    html[data-theme="dark"] body {
+      background-color: #222222 !important; 
+      color: #e8e8e8 !important; 
+    }
+
+    html[data-theme="dark"] h1,
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] h3,
+    html[data-theme="dark"] p {
+      color: #e8e8e8 !important;
+    }
+
+    html[data-theme="dark"] a,
+    html[data-theme="dark"] .note-title,
+    html[data-theme="dark"] .menu-perfil a {
+      color: #6699ff !important; 
+    }
+
+    html[data-theme="dark"] .note-date,
+    html[data-theme="dark"] time,
+    html[data-theme="dark"] .section-title {
+      color: #a0a0a0 !important;
+    }
+  </style>
+
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (systemPrefersDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Courier Prime + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="/blog/assets/css/style.css">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Início | A cabeça da Mákina</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Início" />
+<meta name="author" content="Flávio Martins" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="I read the air and write bits of my understanding." />
+<meta name="twitter:description" property="og:description" content="I read the air and write bits of my understanding." />
+<link rel="canonical" href="https://makinadeideias.github.io/blog/" />
+<meta property="og:url" content="https://makinadeideias.github.io/blog/" />
+<meta property="og:site_name" content="A cabeça da Mákina" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Início" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Flávio Martins"},"description":"I read the air and write bits of my understanding.","headline":"Início","name":"A cabeça da Mákina","url":"https://makinadeideias.github.io/blog/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+        <h1 class="logo" style="margin: 0;">
+          <a href="/blog/">A cabeça da Mákina</a>
+        </h1>
+        
+
+
+        <button id="theme-btn" class="theme-btn" aria-label="Alternar tema" type="button" style="margin-left: auto;">
+          <!-- Ícone do Sol (Modo Claro) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Ícone da Lua (Modo Escuro) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <hr class="sep">
+    </header>
+
+    <main class="content">
+      <!-- Seção Perfil (Foto + Frase + Tags Dinâmicas) -->
+<section class="profile-section">
+  <div class="profile-header">
+    <img src="https://avatars.githubusercontent.com/u/244601701?v=4" alt="Flávio Martins" class="avatar" onerror="this.style.display='none'">
+    <div class="profile-info">
+      <p class="site-bio">I read the air and write bits of my understanding.</p>
+      <!-- Novo Menu -->
+      <nav class="menu-perfil">
+        <a href="/blog">Blog</a>
+      <a href="/blog/categorias/">ASSUNTOS</a>
+<a href="/blog/publica/">publicações</a>
+      <a href="/blog/bio">Sobre</a>
+      </nav>
+      <!-- Tags geradas a partir dos posts -->
+      <div class="topic-tags">
+        
+        
+      </div>
+    </div>
+  </div>
+</section>
+<hr class="sep-light">
+
+<!-- Posts mais recentes (Estilo Minimalista em 2 Colunas) -->
+<section class="notes-container">
+  
+  <h2 class="section-title">Meus rabiscos</h2>
+
+  <ul class="notes-list">
+    
+      <li>
+        <time datetime="2026-12-02T07:00:00-03:00" class="note-date">
+          02 Dec 2026
+        </time>
+        <a href="/blog/2026/12/02/morrer/" class="note-title">
+          Morrer não é perder a vida
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-09-17T07:20:00-03:00" class="note-date">
+          17 Sep 2026
+        </time>
+        <a href="/blog/2026/09/17/ia-eleicao/" class="note-title">
+          IA, eleições e o direito à verdade
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-09-14T07:20:12-03:00" class="note-date">
+          14 Sep 2026
+        </time>
+        <a href="/blog/2026/09/14/terra/" class="note-title">
+          Terra pra quem?
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-09-11T07:20:00-03:00" class="note-date">
+          11 Sep 2026
+        </time>
+        <a href="/blog/2026/09/11/ausencia/" class="note-title">
+          Ausências e existências
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-09-08T07:18:00-03:00" class="note-date">
+          08 Sep 2026
+        </time>
+        <a href="/blog/2026/09/08/parada/" class="note-title">
+          A parada é brega
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-09-05T07:18:00-03:00" class="note-date">
+          05 Sep 2026
+        </time>
+        <a href="/blog/2026/09/05/correntes/" class="note-title">
+          Quem tem medo sai da frente
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-09-02T07:18:00-03:00" class="note-date">
+          02 Sep 2026
+        </time>
+        <a href="/blog/2026/09/02/teoria/" class="note-title">
+          Tenho uma teoria
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-08-27T07:20:00-03:00" class="note-date">
+          27 Aug 2026
+        </time>
+        <a href="/blog/2026/08/27/USA/" class="note-title">
+          American dream or nightmare?
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-08-21T07:18:00-03:00" class="note-date">
+          21 Aug 2026
+        </time>
+        <a href="/blog/2026/08/21/salavazia/" class="note-title">
+          404
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-08-16T07:20:00-03:00" class="note-date">
+          16 Aug 2026
+        </time>
+        <a href="/blog/2026/08/16/cabeca-do-santo/" class="note-title">
+          Socorro
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-08-11T07:20:00-03:00" class="note-date">
+          11 Aug 2026
+        </time>
+        <a href="/blog/2026/08/11/atesto/" class="note-title">
+          Aforismos e desaforos
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-07-27T07:18:00-03:00" class="note-date">
+          27 Jul 2026
+        </time>
+        <a href="/blog/2026/07/27/hitler/" class="note-title">
+          O dia em que Hitler invadiu minha sala
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2026-02-26T07:20:00-03:00" class="note-date">
+          26 Feb 2026
+        </time>
+        <a href="/blog/2026/02/26/bettering-myself/" class="note-title">
+          Bettering Myself
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2025-03-23T07:00:00-03:00" class="note-date">
+          23 Mar 2025
+        </time>
+        <a href="/blog/2025/03/23/doutor/" class="note-title">
+          O doutor e o taxista
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2024-10-01T07:00:00-03:00" class="note-date">
+          01 Oct 2024
+        </time>
+        <a href="/blog/2024/10/01/Enzo/" class="note-title">
+          Enzo
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2024-10-01T07:00:00-03:00" class="note-date">
+          01 Oct 2024
+        </time>
+        <a href="/blog/2024/10/01/davi/" class="note-title">
+          Quais
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2023-01-23T07:20:00-03:00" class="note-date">
+          23 Jan 2023
+        </time>
+        <a href="/blog/2023/01/23/Livramento/" class="note-title">
+          Livramento
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2022-12-31T07:00:00-03:00" class="note-date">
+          31 Dec 2022
+        </time>
+        <a href="/blog/2022/12/31/pretos/" class="note-title">
+          Black teacher's society
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2022-12-31T07:00:00-03:00" class="note-date">
+          31 Dec 2022
+        </time>
+        <a href="/blog/2022/12/31/malu/" class="note-title">
+          Malu
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2022-12-31T07:00:00-03:00" class="note-date">
+          31 Dec 2022
+        </time>
+        <a href="/blog/2022/12/31/curriculo/" class="note-title">
+          Currículo
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2022-12-31T07:00:00-03:00" class="note-date">
+          31 Dec 2022
+        </time>
+        <a href="/blog/2022/12/31/beijaflor/" class="note-title">
+          O vento que beija-flor
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-10-20T07:00:00-03:00" class="note-date">
+          20 Oct 2018
+        </time>
+        <a href="/blog/2018/10/20/acarne/" class="note-title">
+          A carne
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-09-04T07:20:00-03:00" class="note-date">
+          04 Sep 2018
+        </time>
+        <a href="/blog/2018/09/04/ginastica/" class="note-title">
+          Você já fez ginástica cerebral?
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-09-04T07:20:00-03:00" class="note-date">
+          04 Sep 2018
+        </time>
+        <a href="/blog/2018/09/04/estrelasolitaria/" class="note-title">
+          A estrela solitária
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-09-04T07:20:00-03:00" class="note-date">
+          04 Sep 2018
+        </time>
+        <a href="/blog/2018/09/04/brincadeira/" class="note-title">
+          Brincadeira de criança
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-09-04T07:20:00-03:00" class="note-date">
+          04 Sep 2018
+        </time>
+        <a href="/blog/2018/09/04/blackseven/" class="note-title">
+          Black seven
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-08-25T08:00:00-03:00" class="note-date">
+          25 Aug 2018
+        </time>
+        <a href="/blog/2018/08/25/cheeseburger/" class="note-title">
+          You'll have to swallow my cheeseburger
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-08-25T07:00:00-03:00" class="note-date">
+          25 Aug 2018
+        </time>
+        <a href="/blog/2018/08/25/burro/" class="note-title">
+          O velho, o menino e o burro
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-07-15T07:00:00-03:00" class="note-date">
+          15 Jul 2018
+        </time>
+        <a href="/blog/2018/07/15/ctrz/" class="note-title">
+          Se tudo der errado, pressione ctrl+z
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-05-04T07:20:00-03:00" class="note-date">
+          04 May 2018
+        </time>
+        <a href="/blog/2018/05/04/hipoff/" class="note-title">
+          Hip it off
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-04-20T07:00:00-03:00" class="note-date">
+          20 Apr 2018
+        </time>
+        <a href="/blog/2018/04/20/parlezvous/" class="note-title">
+          Parlez-vous English?
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-04-04T07:20:00-03:00" class="note-date">
+          04 Apr 2018
+        </time>
+        <a href="/blog/2018/04/04/finks/" class="note-title">
+          My mudder finks fadder is a man of faif
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-04-04T07:20:00-03:00" class="note-date">
+          04 Apr 2018
+        </time>
+        <a href="/blog/2018/04/04/chesseburguer2md/" class="note-title">
+          Engula!
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2018-03-04T07:20:00-03:00" class="note-date">
+          04 Mar 2018
+        </time>
+        <a href="/blog/2018/03/04/isee/" class="note-title">
+          I see
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2017-02-04T08:20:00-02:00" class="note-date">
+          04 Feb 2017
+        </time>
+        <a href="/blog/2017/02/04/ebook/" class="note-title">
+          The ebook is on the tablet
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2016-04-13T07:00:00-03:00" class="note-date">
+          13 Apr 2016
+        </time>
+        <a href="/blog/2016/04/13/virtualia/" class="note-title">
+          Virtualia
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2015-09-05T07:18:00-03:00" class="note-date">
+          05 Sep 2015
+        </time>
+        <a href="/blog/2015/09/05/intui/" class="note-title">
+          Intuí
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-12-30T08:00:00-02:00" class="note-date">
+          30 Dec 2012
+        </time>
+        <a href="/blog/2012/12/30/Not-that-smart/" class="note-title">
+          Not that smart
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-12-25T08:00:00-02:00" class="note-date">
+          25 Dec 2012
+        </time>
+        <a href="/blog/2012/12/25/Vem/" class="note-title">
+          Vem!
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-12-25T08:00:00-02:00" class="note-date">
+          25 Dec 2012
+        </time>
+        <a href="/blog/2012/12/25/Alert-geral/" class="note-title">
+          Alert geral
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-12-23T08:00:00-02:00" class="note-date">
+          23 Dec 2012
+        </time>
+        <a href="/blog/2012/12/23/Aos-que-se-foram/" class="note-title">
+          Aos que se foram
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-12-17T08:00:00-02:00" class="note-date">
+          17 Dec 2012
+        </time>
+        <a href="/blog/2012/12/17/Migre/" class="note-title">
+          Migre já
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-12-13T08:00:00-02:00" class="note-date">
+          13 Dec 2012
+        </time>
+        <a href="/blog/2012/12/13/novo/" class="note-title">
+          X imagem de Y ou o deslocamento
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-12-13T08:00:00-02:00" class="note-date">
+          13 Dec 2012
+        </time>
+        <a href="/blog/2012/12/13/mail/" class="note-title">
+          E-mails
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-22T08:00:00-02:00" class="note-date">
+          22 Jan 2012
+        </time>
+        <a href="/blog/2012/01/22/estradaruga/" class="note-title">
+          Toda estrada
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-21T08:00:00-02:00" class="note-date">
+          21 Jan 2012
+        </time>
+        <a href="/blog/2012/01/21/Um-tu%C3%ADte-sepulcral/" class="note-title">
+          Um tuíte sepulcral
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-15T09:00:00-02:00" class="note-date">
+          15 Jan 2012
+        </time>
+        <a href="/blog/2012/01/15/ades/" class="note-title">
+          Chile boa sorte
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-15T08:00:00-02:00" class="note-date">
+          15 Jan 2012
+        </time>
+        <a href="/blog/2012/01/15/Santiago-96-a-104/" class="note-title">
+          Santiago - 96 a 104
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-14T08:00:00-02:00" class="note-date">
+          14 Jan 2012
+        </time>
+        <a href="/blog/2012/01/14/Santiago-84-a-94/" class="note-title">
+          Santiago - 84 a 94
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-13T08:00:00-02:00" class="note-date">
+          13 Jan 2012
+        </time>
+        <a href="/blog/2012/01/13/Santiago-66-a-83/" class="note-title">
+          Santiago - 66 a 83
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-12T08:00:00-02:00" class="note-date">
+          12 Jan 2012
+        </time>
+        <a href="/blog/2012/01/12/Santiago-41-a-65/" class="note-title">
+          Santiago -  41 a 65
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-11T08:00:00-02:00" class="note-date">
+          11 Jan 2012
+        </time>
+        <a href="/blog/2012/01/11/Santiago-31-a-40/" class="note-title">
+          Santiago - 31 a 40
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-09T08:00:00-02:00" class="note-date">
+          09 Jan 2012
+        </time>
+        <a href="/blog/2012/01/09/Santiago-21-a-30/" class="note-title">
+          Santiago - 21 a 30
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-08T08:00:00-02:00" class="note-date">
+          08 Jan 2012
+        </time>
+        <a href="/blog/2012/01/08/Santiago-11-a-20/" class="note-title">
+          Santiago - 11 a 20
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-06T08:00:00-02:00" class="note-date">
+          06 Jan 2012
+        </time>
+        <a href="/blog/2012/01/06/Santiago-1-a-10/" class="note-title">
+          Santiago -  1 a 10
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-04T08:00:00-02:00" class="note-date">
+          04 Jan 2012
+        </time>
+        <a href="/blog/2012/01/04/Taxista-em-Santiago/" class="note-title">
+          Taxista em Santiago
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2012-01-04T08:00:00-02:00" class="note-date">
+          04 Jan 2012
+        </time>
+        <a href="/blog/2012/01/04/santiago/" class="note-title">
+          Santiago
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2009-10-04T07:00:00-03:00" class="note-date">
+          04 Oct 2009
+        </time>
+        <a href="/blog/2009/10/04/monlevade/" class="note-title">
+          As curvas e o destino
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2009-04-20T07:00:00-03:00" class="note-date">
+          20 Apr 2009
+        </time>
+        <a href="/blog/2009/04/20/quinta/" class="note-title">
+          Terça e quinta
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2009-04-09T07:00:00-03:00" class="note-date">
+          09 Apr 2009
+        </time>
+        <a href="/blog/2009/04/09/caminhoneiro/" class="note-title">
+          Meu aniversário
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2008-09-07T07:00:00-03:00" class="note-date">
+          07 Sep 2008
+        </time>
+        <a href="/blog/2008/09/07/nomes/" class="note-title">
+          Nomes próprios - gênese e semântica
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2008-08-01T07:20:00-03:00" class="note-date">
+          01 Aug 2008
+        </time>
+        <a href="/blog/2008/08/01/arre/" class="note-title">
+          Arre
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2007-12-18T08:20:00-02:00" class="note-date">
+          18 Dec 2007
+        </time>
+        <a href="/blog/2007/12/18/digging/" class="note-title">
+          Digging deep holes
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2007-12-16T08:00:00-02:00" class="note-date">
+          16 Dec 2007
+        </time>
+        <a href="/blog/2007/12/16/umida/" class="note-title">
+          Úmida
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2007-06-17T07:20:00-03:00" class="note-date">
+          17 Jun 2007
+        </time>
+        <a href="/blog/2007/06/17/mane/" class="note-title">
+          Ê, mané
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2007-05-01T07:20:00-03:00" class="note-date">
+          01 May 2007
+        </time>
+        <a href="/blog/2007/05/01/imperfect/" class="note-title">
+          Imperfect
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2007-02-13T08:20:00-02:00" class="note-date">
+          13 Feb 2007
+        </time>
+        <a href="/blog/2007/02/13/chamado/" class="note-title">
+          O chamado
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2007-01-03T08:18:00-02:00" class="note-date">
+          03 Jan 2007
+        </time>
+        <a href="/blog/2007/01/03/receita/" class="note-title">
+          Receita para ser feliz
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2006-01-09T08:00:00-02:00" class="note-date">
+          09 Jan 2006
+        </time>
+        <a href="/blog/2006/01/09/tecnostalgia/" class="note-title">
+          Tecnostalgia
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2004-11-11T08:20:00-02:00" class="note-date">
+          11 Nov 2004
+        </time>
+        <a href="/blog/2004/11/11/circulo/" class="note-title">
+          Círculo vicioso
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2003-12-14T08:00:00-02:00" class="note-date">
+          14 Dec 2003
+        </time>
+        <a href="/blog/2003/12/14/afriend/" class="note-title">
+          What a friend is
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2003-01-10T08:00:00-02:00" class="note-date">
+          10 Jan 2003
+        </time>
+        <a href="/blog/2003/01/10/namoro/" class="note-title">
+          Namoro virtual
+        </a>
+      </li>
+    
+      <li>
+        <time datetime="2003-01-10T08:00:00-02:00" class="note-date">
+          10 Jan 2003
+        </time>
+        <a href="/blog/2003/01/10/se-eu-fosse-virtual/" class="note-title">
+          Se eu fosse virtual
+        </a>
+      </li>
+    
+  </ul>
+
+</section>
+
+<!-- CSS Exclusivo para a lista de posts -->
+<style>
+  /* Container da lista com fonte monoespaçada */
+  .notes-container {
+    font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, "Courier New", monospace;
+    margin-top: 2rem;
+  }
+
+  /* Título da seção */
+  .notes-container h2 {
+    font-size: 1.2rem;
+    color: #333; /* Cor escura do título */
+    margin-bottom: 1.5rem;
+  }
+
+  /* Remoção das bolinhas, margens e REDUÇÃO da fonte em 15% */
+  .notes-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    font-size: 85%; /* Reduz o tamanho da fonte da lista inteira */
+  }
+
+  /* Flexbox para colocar data e título na mesma linha */
+  .notes-list li {
+    display: flex;
+    margin-bottom: 1.2rem;
+    align-items: baseline; /* Alinha o texto pela base da fonte */
+  }
+
+  /* Estilo da Data (Primeira Coluna) */
+  .note-date {
+    color: #5a5555; /* Tom de cinza */
+    min-width: 100px; /* Ajustado levemente para a nova proporção da fonte */
+    margin-right: 25px; /* ESPAÇO entre a data e o título mantido */
+    flex-shrink: 0; 
+    font-size: 110%; /* Aumenta o tamanho da fonte em exatamente 10% */
+  }
+
+  /* Estilo do Título (Segunda Coluna) */
+  .note-title {
+    color: #0056b3; /* Tom de azul igual ao da imagem */
+    text-decoration: none !important; /* REMOVE o sublinhado dos links */
+    font-weight: light bold; /* Deixa o título em negrito */
+    font-size: 110%; /* Aumenta o tamanho da fonte em exatamente 10% */
+  }
+
+
+  /* Efeito opcional ao passar o mouse por cima do título (sem sublinhado) */
+  .note-title:hover {
+    text-decoration: none !important;
+    opacity: 0.8; 
+  }
+</style>
+    </main>
+
+    <footer class="footer">
+      <hr class="sep">
+      <p>&copy; 2026 Flávio Martins · Publicado com Jekyll</p>
+    </footer>
+  </div>
+
+  <script>
+    const themeBtn = document.getElementById('theme-btn');
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const nextTheme = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      localStorage.setItem('theme', nextTheme);
+    });
+  </script>
+</body>
+</html>
