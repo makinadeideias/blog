@@ -18,7 +18,7 @@ jobs:
 
       - name: Instalar dependências e gerar site Jekyll
         run: |
-          RUBY_BIN=$(find /opt/hostedtoolcache/Ruby -maxdepth 4 -type d -name "bin" | sort -V | tail -n 1)
+          RUBY_BIN=$(find /opt/hostedtoolcache/Ruby -maxdepth 4 -type d -name "bin" 2>/dev/null | sort -V | tail -n 1)
           if [ -n "$RUBY_BIN" ]; then
             export PATH="$RUBY_BIN:$PATH"
           else
