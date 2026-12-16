@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publicações | A cabeça da Mákina</title>
+  
+  <style>
+    /* 1. Aplica a fonte monoespaçada em todos os elementos do site */
+    body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+      font-family: "Courier New", Courier, ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace !important;
+    }
+
+    /* =========================================
+       2. CORES DO LIGHT MODE (Mais escuro)
+       ========================================= */
+    
+    html[data-theme="light"] body,
+    html[data-theme="light"] p,
+    html[data-theme="light"] h1,
+    html[data-theme="light"] h2,
+    html[data-theme="light"] h3,
+    html[data-theme="light"] h4,
+    html[data-theme="light"] h5,
+    html[data-theme="light"] h6,
+    html[data-theme="light"] li,
+    html[data-theme="light"] span,
+    html[data-theme="light"] div {
+      color: #1a1a1a !important; 
+    }
+
+    /* =========================================
+       3. CORES DO DARK MODE
+       ========================================= */
+    
+    html[data-theme="dark"] body {
+      background-color: #222222 !important; 
+      color: #e8e8e8 !important; 
+    }
+
+    html[data-theme="dark"] h1,
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] h3,
+    html[data-theme="dark"] p {
+      color: #e8e8e8 !important;
+    }
+
+    html[data-theme="dark"] a,
+    html[data-theme="dark"] .note-title,
+    html[data-theme="dark"] .menu-perfil a {
+      color: #6699ff !important; 
+    }
+
+    html[data-theme="dark"] .note-date,
+    html[data-theme="dark"] time,
+    html[data-theme="dark"] .section-title {
+      color: #a0a0a0 !important;
+    }
+  </style>
+
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (systemPrefersDark) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Courier Prime + Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="/blog/assets/css/style.css">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Publicações | A cabeça da Mákina</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Publicações" />
+<meta name="author" content="Flávio Martins" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="I read the air and write bits of my understanding." />
+<meta name="twitter:description" property="og:description" content="I read the air and write bits of my understanding." />
+<link rel="canonical" href="https://makinadeideias.github.io/blog/publica/" />
+<meta property="og:url" content="https://makinadeideias.github.io/blog/publica/" />
+<meta property="og:site_name" content="A cabeça da Mákina" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Publicações" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Flávio Martins"},"description":"I read the air and write bits of my understanding.","headline":"Publicações","url":"https://makinadeideias.github.io/blog/publica/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+        <h1 class="logo" style="margin: 0;">
+          <a href="/blog/">A cabeça da Mákina</a>
+        </h1>
+        
+
+
+        <button id="theme-btn" class="theme-btn" aria-label="Alternar tema" type="button" style="margin-left: auto;">
+          <!-- Ícone do Sol (Modo Claro) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Ícone da Lua (Modo Escuro) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <hr class="sep">
+    </header>
+
+    <main class="content">
+      <!-- Seção Perfil (Foto + Frase + Tags Dinâmicas) -->
+<section class="profile-section">
+  <div class="profile-header">
+    <img src="https://avatars.githubusercontent.com/u/244601701?v=4" alt="Flávio Martins" class="avatar" onerror="this.style.display='none'" />
+    <div class="profile-info">
+      <p class="site-bio">I read the air and write bits of my understanding.</p>
+      <!-- Novo Menu -->
+      <nav class="menu-perfil">
+        <a href="/blog">Blog</a>
+      <a href="/blog/categorias/">ASSUNTOS</a>
+<a href="/blog/publica/">publicações</a>
+      <a href="/blog/bio">Sobre</a>
+      </nav>
+    </div>
+  </div>
+</section>
+<hr class="sep-light" />
+
+<h4 id="artigos-científicos">Artigos científicos</h4>
+
+<ul>
+  <li>(2026) “Isso foi escrito pelo chatgpt”: efeitos de autoria na cultura digital<b>[ver]  </b></li>
+  <li>(2026) Ética e inteligência artificial na educação <b>[ver]  </b></li>
+  <li>(2026) Letramento em prompt para IAG <b>[ver]  </b></li>
+  <li>(2024) Memes, leitura e interpretação de textos  <b>[ver]  </b></li>
+  <li>(2024) Língua inglesa e aprendizagem   <b>[ver] </b></li>
+  <li>(2010) Por que aprender inglês parece ser tão difícil? <b><a href="https://drive.google.com/file/d/19s-0DihJ_H3UeZjhsmgqq_5eszvTGQgM/view?usp=sharing">ver</a> </b></li>
+</ul>
+
+<h4 id="artigos-de-opinião">Artigos de opinião</h4>
+
+<ul>
+  <li>(2026) O dia em que Hitler invadiu minha sala  <b><a href="https://www.brasildefato.com.br/colunista/educacao-em-direitos-humanos-educar-para-as-sensibilidades/2026/07/27/o-dia-em-que-hitler-invadiu-minha-sala/">ver</a></b></li>
+  <li>(2026) IA, eleições e o direito à verdade  <b><a href="https://www.pressenza.com/pt-pt/2026/09/inteligencia-artificial-eleicoes-e-o-direito-a-verdade/">ver</a> </b></li>
+</ul>
+
+<h4 id="livros">Livros</h4>
+<ul>
+  <li>(2026) A formiguinha preta  <b>[ver] </b></li>
+  <li>(2025) Ontem lavei meu cabelo  <b>[ver] </b></li>
+  <li>(2025) Where is home?  <b>[ver] </b></li>
+  <li>(2024) +100 atividades com ChatGPT para professores <b><a href="https://drive.google.com/file/d/1J_PYGW3bqZWBCRWsawff-SRRbDA2MCB0/view">ver</a></b></li>
+  <li>(2014) A menina que falava bebelês  <b>[ver]  </b></li>
+  <li>(2014) A gatinha que falava siamês  <b>[ver]  </b></li>
+  <li>(2009) Geek poema  <b><a href="https://periodicos.ufmg.br/index.php/txt/article/view/11147/7885">ver</a></b></li>
+  <li>(2008) A incrível história de Emily   <b><a href="https://drive.google.com/file/d/18Jh0IjARp-oPwovVmsyb0Agi1S94Ufki/view?usp=sharing">ver</a> </b></li>
+  <li>(2006) Contos horizontais  <b>[ver]</b></li>
+  <li>(2006) Reflexivas numa mesa de boteco  <b>[ver] </b></li>
+</ul>
+
+<h4 id="entrevistas-e-programas">Entrevistas e programas</h4>
+<ul>
+  <li>(2024) TV Minas <b>[ver]</b></li>
+  <li>(2024) iTChat Portugal <b> <a href="https://www.youtube.com/embed/WICQPBhInTc?si=3vDga5rQMgLT4vnq">ver</a></b></li>
+  <li>(2014) TV UFMG  <b><a href="https://www.youtube.com/embed/P4kj9ZnILt0">ver</a> </b></li>
+</ul>
+
+<h4 id="palestras-lives-e-cursos">Palestras, lives e cursos</h4>
+<ul>
+  <li>(2026) Infortec CEFET-MG  <b>[ver] </b></li>
+  <li>(2026) Brasil de Fato  <b><a href="https://www.youtube.com/embed/-VmSTfQR0Rk">ver</a>  </b></li>
+  <li>(2026) Rede de Formação de professores de EJA <b><a href="https://www.youtube.com/embed/Jxy_-8YT0hQ?si=M3PoNnoI8nvfaHFx">ver</a></b></li>
+  <li>(2026) Educonle UFMG  <b>[ver] </b></li>
+  <li>(2025) Letramento Digital <b><a href="https://www.youtube.com/embed/C4aheYlimMs?si=7c_dXItnOJdESOKo">ver</a></b></li>
+  <li>(2025) Educonle UFMG <b>[ver] </b></li>
+  <li>(2024) Infoxicação digital <b>[ver]</b></li>
+  <li>(2024) Letras UFOP  <b><a href="https://www.youtube.com/embed/i0A5-XGdvGw?si=yhE26FgmgfDj27At">ver</a></b></li>
+  <li>(2024) Seduc Contagem  <b><a href="https://www.youtube.com/embed/cnOW9-iCE1c?si=_PhbReH_lxlXfrf4">ver</a></b></li>
+  <li>(2024) Educonle UFMG  <b><a href="https://www.youtube.com/embed/H-ULcBlZqyk?si=azfAEag0-fO63Bct">ver</a> </b><b><a href="https://www.youtube.com/embed/2T2dYhiOa5g?si=yw0UrVJfxD6kDgBD">ver</a></b></li>
+  <li>(2024) Infortec CEFET-MG  <b><a href="https://www.youtube.com/embed/z_YjmN3aXzY?si=6ImDD_jYQ8SQ0j7S">ver</a></b></li>
+  <li>(2022) Teacher’s Education Summit International  <b><a href="https://www.youtube.com/embed/5_ntJGlwOOw?si=LIJOzayk4csqzlLf">ver</a></b></li>
+</ul>
+
+    </main>
+
+    <footer class="footer">
+      <hr class="sep">
+      <p>&copy; 2026 Flávio Martins · Publicado com Jekyll</p>
+    </footer>
+  </div>
+
+  <script>
+    const themeBtn = document.getElementById('theme-btn');
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const nextTheme = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      localStorage.setItem('theme', nextTheme);
+    });
+  </script>
+</body>
+</html>
